@@ -1,0 +1,92 @@
+.supplier-page {
+    padding: 30px;
+    background-color: #f9fafb;
+    font-family: 'Poppins', sans-serif;
+}
+
+.supplier-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    margin-left: 10px;
+}
+
+.supplier-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #6366f1; /* Indigo */
+}
+
+.supplier-header button {
+    padding: 12px 20px;
+    background-color: #6366f1; /* Indigo */
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.supplier-header button:hover {
+    background-color: #4f46e5;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.3);
+}
+
+.add-sup {
+    margin: 0 auto;
+}
+
+.supplier-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 50px;
+}
+
+.supplier-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    margin: 8px 0;
+    font-size: 1.1rem;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb; /* Light gray border */
+    border-radius: 12px;
+    color: #374151; /* Dark gray text */
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.supplier-item:hover {
+    background-color: #f0f4ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.1);
+}
+
+.supplier-actions button {
+    margin-left: 10px;
+    background-color: #6366f1;
+    font-size: 15px;
+    padding: 8px 16px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.supplier-actions button:hover {
+    background-color: #4f46e5;
+}
+
+.supplier-actions button:last-child {
+    background-color: #ef4444; /* Red */
+}
+
+.supplier-actions button:last-child:hover {
+    background-color: #dc2626; /* Darker Red */
+}

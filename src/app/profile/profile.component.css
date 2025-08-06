@@ -1,0 +1,99 @@
+.profile-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 24px;
+    background-color: #f9fafb;
+    /* light gray background */
+    font-family: 'Inter', sans-serif;
+}
+
+.profile-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.15);
+    /* soft indigo shadow */
+    padding: 48px 40px;
+    width: 60%;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.profile-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 36px rgba(99, 102, 241, 0.3);
+}
+
+.profile-card h1 {
+    font-size: 2.75rem;
+    color: #6366f1;
+    /* Indigo */
+    margin-bottom: 6rem;
+    animation: fadeIn 1s ease-in-out;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.profile-info {
+    padding: 24px;
+    background: #f3f4f6;
+    /* very light gray */
+    border-radius: 12px;
+    box-shadow: inset 5px 5px 10px rgba(99, 102, 241, 0.1);
+    /* subtle indigo inset */
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    font-size: 20px;
+    color: #374151;
+    /* gray-700 */
+    border-bottom: 1px solid #e5e7eb;
+    /* light gray */
+    transition: color 0.2s;
+}
+
+.profile-item label {
+    font-weight: 700;
+    color: #6366f1;
+    /* Indigo */
+}
+
+.profile-item span {
+    color: #1f2937;
+    /* gray-800 */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+    }
+}

@@ -1,0 +1,80 @@
+.transactions-page {
+    padding: 30px;
+    background-color: #f9fafb;
+    font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+h1 {
+    color: #1f2937; /* Dark gray for headings */
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.transaction-search {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.transaction-search input {
+    padding: 10px 14px;
+    border: 1.5px solid #cbd5e1; /* light gray */
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transaction-search input:focus {
+    outline: none;
+    border-color: #6366f1; /* Indigo */
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+}
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.transactions-table th,
+.transactions-table td {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 0.95rem;
+    color: #374151; /* Gray-700 */
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.transactions-table th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+    color: #1f2937;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.4px;
+}
+
+.transactions-table tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.transactions-table tr:hover {
+    background-color: #eef2ff; /* Soft blue hover */
+    transition: background-color 0.2s ease-in-out;
+}

@@ -1,0 +1,65 @@
+.purchase-form-page {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.1);
+    font-family: 'Poppins', sans-serif;
+}
+
+.purchase-form-page h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #6366f1;
+    /* Indigo */
+    font-weight: 700;
+    font-size: 2.5rem;
+    letter-spacing: 0.05em;
+}
+
+.purchase-form-page .form-group {
+    margin-bottom: 20px;
+}
+
+.purchase-form-page .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+    /* Dark gray */
+    padding-left: 8px;
+}
+
+.purchase-form-page .form-group input,
+.purchase-form-page .form-group select,
+.purchase-form-page .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1.5px solid #cbd5e1;
+    /* light gray-blue */
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #1f2937;
+    /* Darker text */
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9fafb;
+    font-family: 'Poppins', sans-serif;
+}
+
+.purchase-form-page .form-group input:focus,
+.purchase-form-page .form-group select:focus,
+.purchase-form-page .form-group textarea:focus {
+    border-color: #6366f1;
+    /* Indigo */
+    outline: none;
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.3);
+    background-color: #ffffff;
+}
+
+.purchase-form-page .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    font-family: 'Poppins', sans-serif;
+}

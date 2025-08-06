@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    border: none;
+}
+
+/* LOGIN AND REGISTER STYLING */
+.auth-container {
+    width: 500px;
+    margin: 8rem auto;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+}
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4f46e5; /* Indigo */
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-container input {
+    margin-bottom: 12px;
+    padding: 12px;
+    font-size: 18px;
+    border: 1.5px solid #cbd5e1; /* light gray-blue */
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.auth-container input:focus {
+    border-color: #6366f1; /* Indigo */
+    outline: none;
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.4);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 14px 0;
+    background-color: #6366f1; /* Indigo */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+button[type="submit"]:hover {
+    background-color: #4f46e5; /* Darker Indigo */
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.6);
+}
+
+.auth-container button:hover {
+    background-color: #4f46e5;
+}
+
+.error-message {
+    color: #e02424; /* bright red */
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.auth-container p {
+    text-align: center;
+    font-weight: 500;
+    color: #374151; /* dark gray */
+}
+
+.auth-container a {
+    color: #6366f1; /* Indigo */
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+    color: #4f46e5; /* Darker Indigo */
+}
+
+.auth-container select {
+    margin-bottom: 12px;
+    padding: 12px;
+    font-size: 18px;
+    border: 1.5px solid #cbd5e1; /* same light gray-blue border */
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+    background-color: white;
+    appearance: none; /* Removes default arrow for better custom styling */
+    cursor: pointer;
+}
+
+.auth-container select:focus {
+    border-color: #6366f1; /* Indigo */
+    outline: none;
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.4);
+}
